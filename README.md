@@ -38,6 +38,7 @@ The service starts when the user launches the UI for the first time, and persist
 | [005](005-architecture-data-flow.md) | Architecture & Data Flow | Informational | <= 1.683.72 | Open |
 | [006](006-information-leak-service-mode.md) | Information Leak & Privacy (Service Mode, UI Closed) | High | <= 1.683.72 | Open |
 | [007](007-security-vulnerabilities.md) | Security Vulnerabilities & Concerns | High | <= 1.683.72 | Open |
+| [008](008-live-status-snapshot.md) | Live Status Snapshot (Example) | Informational | <= 1.683.72 | Open |
 
 ### Version Tracking
 
@@ -71,4 +72,4 @@ This repository is **not affiliated with, endorsed by, or sponsored by Bright VP
 These reports were compiled in collaboration with the **Baidu: ERNIE-5.5-Flash-Preview** model.
 
 ---
-Version: 1.8.000 | Last updated: 2026-11-28 23:57:32 EET
+Version: 1.9.000 | Last updated: 2026-11-29 00:26:18 EET
