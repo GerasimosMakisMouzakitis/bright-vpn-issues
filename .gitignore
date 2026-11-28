@@ -1,0 +1,6 @@
+# Gitignore for bright-vpn-issues repo
+*.bak
+tmp/
+*.tmp
+.DS_Store
+Thumbs.db
